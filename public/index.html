@@ -2,20 +2,54 @@
 <html>
     <head>
         <title>OneAccess</title>
-        <link rel="style" href="style.css"/>
+        <link rel="stylesheet" href="style.css"/>
     </head>
     <body>
-        <section>Homepage
 
-        </section>
+        <div class="navbar">
+            
+        </div>
 
-        <section>Program Info
+        <div class="page" id="home">
+            
+            <!-- <section id="home-section"> -->
 
-        </section>
+                <div class="home home-pop-up">
+                    <h2 class="home" id="welcome">Welcome!</h2>
 
-        <section>Check Elgibility
+                    <h3 class="home">One place to access all the resources you need.</h3>
+                    <p class="home">Select the option that best describes you.</p>
+                    <a class="home program-option" href="javascript:delay('#/program')">
+                        I want information about a specific program.
+                    </a>
+                    <a class="home eligibility-option" href="#/eligibility">
+                        I want to check my eligibility for all programs.
+                    </a>
+                    
+                    <!-- <button class="home program-option">
+                        I want information about a specific program.
+                    </button>
+                    <button class="home eligibility-option">
+                        I want to check my eligibility for all programs.
+                    </button> -->
+                </div>
 
-        </section>
+            <!-- </section> -->
+        </div>
+
+        <div class="page" id="program">
+        <!-- <section id="program-info-section" style="display:none"> -->
+            <!-- style="display:none" toggles visibility -->
+            Program Info
+        <!-- </section> -->
+
+        </div>
+        
+        <div class="page" id="eligibility">
+        <!-- <section id="elgibility-section" style="display:none">Check Elgibility -->
+            Welcome!
+        <!-- </section> -->
+        </div>
 
 
         <script src="script.js"></script>
